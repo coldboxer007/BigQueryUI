@@ -1,0 +1,5 @@
+{
+  "name": "AI CV-to-Job Matcher",
+  "description": "An intelligent web application that uses Gemini to parse your CV, match it against relevant job openings, and provide salary forecasts.",
+  "requestFramePermissions": []
+}
